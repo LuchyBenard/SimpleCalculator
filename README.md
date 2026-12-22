@@ -1,5 +1,5 @@
 Simple Calculator
-A lightweight, easy-to-use calculator application written in Java to perform basic arithmetic operations.
+A lightweight, is an easy-to-use calculator application written in Java to perform basic arithmetic operations.
 Features
 Bullet Addition (+): Add two numbers together.
 Bullet Subtraction (-): Subtract one number from another.
